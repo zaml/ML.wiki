@@ -1,0 +1,1 @@
+![](http://kodakphotoscanner.com/img/footer-full.jpg)
