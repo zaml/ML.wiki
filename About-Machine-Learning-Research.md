@@ -1,10 +1,10 @@
-Abstract
+**Abstract**
 
 Scientific research pursues the acquisition of knowledge through 4 main different methods: intuition, authority, rationalism and empiricism. All of these methods are often related to human-driven phenomena, where standard research methods and designs can be used to acquire new knowledge. On the other side, these methods and techniques become challenged when the human factor is removed from the map and the discovery of knowledge is attained by artificial methods.
 
 In this article, I will focus on describing the caveats and methodological problems for scientific research on knowledge discovery using machine learning; the branch of artificial intelligence in charge of the development of simulated learning by computers.
 
-Research Theory
+**Research Theory**
 
 As defined by the computer gaming pioneer Arthur Samuel (1959) machine learning is a “field of study that gives computers the ability to learn without being explicitly programmed”. This subfield of artificial intelligence looks to empower computers with the capability to learn from experience in order to create inference over a possible outcome used later to take a decision. Samuel’s definition is simplistic; enough to ignite the initial unformed thoughts but is far off on giving a more abridged definition of what this actually means. Mitchell (1997), on the other hand, states in a more formal manner that machine learning is achieved when a computer program learns from experience “E” with respect to some task “T” and some performance measure “P”, if its performance on “T”, as measured by “P” improves with experience “E”.
 
@@ -18,7 +18,7 @@ One of the core methodological issues found on the literature on machine learnin
 
 In addition to the poor generalization from the existent methods; there are other concerns as stated by Provost, such as how machine learning research studies fail to explain their contribution made to the scientific field, the time invested in the study on engineering solutions rather than actually following a scientific formal process to demonstrate cause and effect or relationship between variables, and the lack of explanation of the role of the human agent on data collection and decision making within the algorithms’ domain and the impact on the algorithm’s results (influence of the researcher). All of this contributes to the development of a broad spectrum of papers and research studies with many flavors and colors, where research methods and designs are not always formally defined.
 
-Research Method
+**Research Method**
 
 Learning is the human cognitive process of acquiring or modifying behaviors, values or preferences that involves the processing of information over extended periods of time. It is clear that humans do not learn everything at once; knowledge is acquired through experience and this takes time. Learning in computers, in a similar fashion to human learning, is achieved when an agent improves its performance on future tasks after making or recording observations about the execution setting (Norvig, 2010). Synthetic learning is simulated by the use of creative mathematical algorithms (statistics primarily) that will try to predict or construct new information based on existent data. One of the most common artificial intelligence learning techniques uses linear regression to create estimations. Is often treated as “intelligent”, a computer program that is able to predict the value based on several independent variables and a single dependent variable. For example, linear regression, can actually take discrete independent variables such as the number of rooms, square feet size of the house, population size, age of the home and the dependent variable price, to build a model where all the independent variables will be used to generate a hypothesis (linear function) that will try, as best as possible, to fit to the existent home prices. The linear function created becomes now an approximated model that will be used to prophesy the price value for a new entry of independent parameters. This model is incomplete and subject to be affected by extraneous variables such as criminality indexes, environmental contamination, water problems, or just constant traffic jams that will make that house somehow undesirable. In a normal situation, a buyer might visit the house and found out that there are issues in the neighborhood that will make the price of that property to be 35 percent lower than what the algorithm predicted (the case of a luxury house in urban marginal areas). If we examine the main task, which is represented by the linear regression model, we can prove, mathematically, that the prediction was accurate based on the analysis of the independent variables but completely unacceptable for the buyer who found that house was pinpointed in a unfortunate location. This generates evidence that the algorithm over-fitted the dataset causing the prediction to be far off the reality.
 
@@ -30,7 +30,7 @@ The examples exposed so far, are representative to supervised and unsupervised l
 
 Machine learning is full of uncertainty, where researches often use trial and error on different mathematical methods in order to answer the research question. Literature found on this discipline often emphasizes exploratory research (Dietterich, 1990) as a method to be used since the researcher commonly spends a lot of time building and understanding the research problem, developing the hypothesis and testing different methods to answer the research question. Exploration is a key element in this research scheme, what tells that there is not a one-size-fits-all solution that might solve the research problem, often focused on internal validity where generalization habitually is left aside. Dietterich also arguments that testing is highly empirical driving sometimes the researcher to look for other algorithm implementations in order to use the comparison on performance and accuracy of the prediction as an argument for validity, if any.
 
-Research Design
+**Research Design**
 
 Machine learning is a discipline that emulates human learning by using 2 main techniques: supervised and unsupervised learning. Supervised learning occurs when learning algorithms feeds from a data set that contains a set of independent variables and one independent variable and it is considered to be the source of truth. The dataset with the valid values is a training set that will be used to create inference over new independent variables to predict the dependent variable for those values. The causal relationship between the independent variables and the dependent variables on the training set has been confirmed. On the other hand, the training set in the unsupervised learning model is unlabeled, which means that the dependent variable is not present; all the values in the dataset are only independent variables.
 
@@ -42,13 +42,13 @@ Traditional research designs are informally excluded from machine learning probl
 
 Research design on machine learning is then abstracted to ten-thousand-feet, where the entire equation is seen heuristically; the entire design then can be epitomized in a few steps. Langley (1987) defined that machine learning papers and research efforts, independently of the learning strategy (supervised or unsupervised), can follow a single plan for learning and knowledge discovery. Langley identifies 9 main steps that machine learning research design must follow. The initial is the goal of research, where the searcher looks to model the research problem and hypothesis. The second step focuses on the description of the task, where the problem is analyzed and the strategy for solving the problem is identified. The third step is the model representation where the artificial learning process is blueprinted and the input-processing-output model is theorized. The fourth step defines the performance measures that will help identify and test if the algorithm is capable of learning. The fifth step emphasis is on choosing and testing the right learning algorithm. The sixth, seventh, eighth and ninth steps are oriented to perform data analysis and documentation of the research results.
 
-Conclusion
+**Conclusion**
 
 Machine learning is, fundamentally, an empirical science where validation is achieved through observation, recording of values and analysis. The algorithms used for this subfield are approximations to what we considered the best model for learning and none of them are near close to be a true representation of human intelligence and reasoning (for the moment). The research methods and designs for machine learning are still under development; meaning that the existent ones can be partially used but does not always provide a great fit for learning-based research.
 
 Machine learning is a discipline in constant movement. Algorithms, volume and data quality, real-life applications change and the research problems also evolve. It is anticipated then that research methods and designs will also change making this area of research to be moving in a “Brownian” way, where nothing is constant and the only constant is change.
 
-References
+**References**
 
 Christensen, L. B., Johnson, R. B., Turner, L. A. (2011) Research Methods, Design, and Analysis, 11th edition. Pearson.
 
